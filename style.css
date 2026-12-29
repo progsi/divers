@@ -6,6 +6,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans",sy
 header{text-align:center;padding-bottom:12px}
 header p{margin-inline:auto}
 h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:0 0 12px;letter-spacing:-.02em}
+h1 span{color:var(--link)}
 h2{font-size:clamp(26px,3vw,34px);line-height:1.15;margin:0 0 12px}
 main>section{text-align:center}main>section>p{margin-inline:auto}
 .group,.grid,pre{text-align:left}
