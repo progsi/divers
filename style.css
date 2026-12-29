@@ -12,7 +12,7 @@ main>section{text-align:center}main>section>p{margin-inline:auto}
 h3{font-size:22px;line-height:1.25;margin:0}
 p{max-width:68ch;margin:0 0 14px}
 a{color:var(--link);text-underline-offset:3px}
-.paper{font-size:20px;line-height:1.35;font-weight:600;margin-bottom:8px}.authors{font-size:18px;margin-bottom:4px}.venue{color:var(--soft);font-size:18px}
+.paper{font-size:20px;line-height:1.35;font-weight:600;margin-bottom:8px}.authors{font-size:18px;max-width:none;margin-bottom:4px}.affiliations{max-width:none;margin-bottom:8px}sup{font-size:.7em;line-height:0}.venue{color:var(--soft);font-size:18px}
 .abstract{padding-block:28px}.abstract p{max-width:80ch;text-align:left}
 pre{overflow-x:auto;background:var(--panel);padding:16px;border-radius:8px;font-size:14px;line-height:1.5;margin:12px 0 0}
 nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;justify-content:center}
