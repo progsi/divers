@@ -25,7 +25,7 @@ nav a:hover{background:#111}
 .group{padding:28px 0 8px;border-top:1px solid var(--line);margin-top:20px}
 .group>p{max-width:none;color:var(--soft);margin:2px 0 16px}
 .song{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:24px}
-.refs{background:var(--panel);border-radius:8px;padding:14px;display:grid;gap:16px;align-content:start}
+.refs{background:#e8ebf0;border:1.5px solid #7d8694;border-radius:8px;padding:14px;display:grid;gap:16px;align-content:start}
 h4{font-size:15px;margin:0 0 10px}.refs h4{margin:0}.new{padding-top:14px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}
 .card{margin:0}
