@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DiVers: version examples</title>
+<meta name="description" content="Listening examples from the Diverse Versions Dataset (DiVers) for musical version identification.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band">
+  <h1>Diverse Versions Dataset</h1>
+  <p class="paper">Towards Robust Version Identification in the Wild: A Dataset, Benchmark, and Fine-Tuning Study</p>
+  <p class="authors">Simon Hachmeier, R. Oguz Araz, Dmitry Bogdanov, Robert Jäschke, Xavier Serra</p>
+  <p class="venue">ISMIR 2026</p>
+  <nav aria-label="Resources">
+    <a href="https://archives.ismir.net/ismir2026/paper/000024.pdf">Paper (PDF)</a>
+    <a href="https://ismir2026program.ismir.net/poster_49.html">ISMIR page</a>
+    <a href="https://doi.org/10.5281/zenodo.21396813">Data on Zenodo</a>
+    <a href="https://github.com/progsi/divers_dataset">Code on GitHub</a>
+    <a href="https://divers.streamlit.app/">Explorer app</a>
+  </nav>
+</header>
+
+<main>
+  <section class="band abstract" aria-labelledby="abstract-h">
+    <h2 id="abstract-h">Abstract</h2>
+    <p>Existing datasets for musical version identification (VI) are primarily derived from curated metadata sources such as SecondHandSongs and Discogs, and are therefore dominated by professionally recorded tracks. This leads to a domain mismatch with real-world scenarios, where amateur and user-generated content is prevalent.</p>
+    <p>To address this limitation, we introduce DiVers, a large-scale VI dataset comprising over 1.1 million musical versions, with train–validation–test splits compatible with established datasets such as Discogs-VI-YT, SHS100K, and Da-TACOS. In addition to standard version-level annotations, DiVers provides automatically assigned tags (e.g., instrumental, live) and segment-level predictions indicating the presence or absence of music.</p>
+    <p>We evaluate the proposed dataset by training state-of-the-art VI systems. Our results show that models trained on DiVers achieve substantially improved robustness to acoustically diverse and noisy inputs, while maintaining a stable performance on cleaner, studio-quality benchmarks. We release the dataset metadata, code for its construction, and all experimental pipelines to support reproducibility.</p>
+  </section>
+
+  <section class="band" aria-labelledby="examples-h">
+    <h2 id="examples-h">Examples</h2>
+    <p>Each song has two versions from <a href="https://github.com/MTG/discogs-vi-dataset">Discogs-VI-YT</a> for reference and six new versions from DiVers. Select a video to play it here.</p>
+    <div class="switch" role="group" aria-label="Group examples">
+      <button type="button" id="by-song" aria-pressed="true">By song</button>
+      <button type="button" id="by-type" aria-pressed="false">By version type</button>
+    </div>
+    <div id="examples" aria-live="polite"><p>Loading examples…</p></div>
+    <noscript><p>This page needs JavaScript to show the videos.</p></noscript>
+  </section>
+
+  <section class="band" aria-labelledby="cite-h">
+    <h2 id="cite-h">Cite</h2>
+    <pre tabindex="0">@inproceedings{hachmeier2026divers,
+  title     = {Towards Robust Version Identification in the Wild:
+               A Dataset, Benchmark, and Fine-Tuning Study},
+  author    = {Hachmeier, Simon and Araz, R. Oguz and Bogdanov, Dmitry
+               and J{\"a}schke, Robert and Serra, Xavier},
+  booktitle = {Proceedings of the International Society for Music
+               Information Retrieval Conference (ISMIR)},
+  year      = {2026},
+  pages     = {215--222}
+}</pre>
+  </section>
+</main>
+
+<footer class="band">
+  <p>The videos are hosted by YouTube and belong to their respective owners; no audio or video is stored here. Preview images load from YouTube when you open this page, and the player loads only when you select a video. Videos can disappear or be blocked in some countries.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
